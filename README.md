@@ -2,6 +2,8 @@
 
 A Node.js and Express backend for registering users, logging in, and managing the signed-in account. Mongoose stores users in MongoDB. The API hashes passwords with bcryptjs and issues JSON Web Tokens (JWTs) on login.
 
+VIDEO :- https://drive.google.com/file/d/1LtZ5kKl4vmwBwtZJY21NcYssH-okGMW4/view?usp=sharing
+
 <img width="1916" height="1017" alt="image" src="https://github.com/user-attachments/assets/a94de6dd-b2b8-4d91-bab7-3ae5cfb228aa" />
 
 <img width="1917" height="993" alt="image" src="https://github.com/user-attachments/assets/a1041008-93f4-4358-9e27-41df20dbbaf9" />
